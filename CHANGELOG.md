@@ -4,6 +4,18 @@ All notable changes to StuxieDev's status page (status.stuxie.dev) are documente
 v26.10.23 this project uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`, the UTC release date, with `-1`, `-2`…
 for later releases the same day); earlier releases used [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v26.11.29
+
+### Added
+
+- **Fluxer.Dad**, the fan-made pet-the-founder page, is monitored through its `/api/health`.
+
+### Changed
+
+- **Fluxer.Now is now Setup.Fluxer.Now**, checked at setup.fluxer.now/api/health (the old address only redirects now).
+- **Fluxer Music is now Fluxer.Music**, checked through its `/api/health`, which answers in every mode.
+- Both keep their history: their slugs (`fluxer-now`, `fluxer-music`) are now set explicitly.
+
 ## v26.11.28
 
 ### Added
