@@ -4,6 +4,18 @@ All notable changes to StuxieDev's status page (status.stuxie.dev) are documente
 v26.10.23 this project uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`, the UTC release date, with `-1`, `-2`…
 for later releases the same day); earlier releases used [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v26.12.02
+
+### Added
+
+- **Stoots Docs**: docs.stoots.stuxie.dev, the documentation for Stoots (StuxieDev's fediverse server), is monitored.
+  The Stoots website follows once its hosting is set up.
+
+### Changed
+
+- The README's list of monitored projects names Fluxer.Music, Setup.Fluxer.Now and Fluxer.Dad as they're now called,
+  and adds the Stoots docs.
+
 ## v26.11.29-1
 
 ### Added
