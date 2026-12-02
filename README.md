@@ -36,6 +36,7 @@ Updated by GitHup whenever the status page is rebuilt (hourly, and when a status
 | Projects | [Setup.Fluxer.Now](https://setup.fluxer.now/api/health) | Up | 100.00% | 100.00% | 100.00% | 793 ms |
 | Projects | [Fluxer.Life](https://fluxer.life/api/health) | Up | 100.00% | 100.00% | 100.00% | 672 ms |
 | Projects | [Fluxer.Dad](https://fluxer.dad/api/health) | Up | 100.00% | 100.00% | 100.00% | 585 ms |
+| Projects | [Stoots Docs](https://docs.stoots.stuxie.dev/) | No data | n/a | n/a | n/a | n/a |
 | StuxieDev Archives | [archives.stuxie.dev](https://archives.stuxie.dev/) | Up | 100.00% | 100.00% | 99.34% | 568 ms |
 | StuxieDev Archives | [archives.stuxiedev.com](https://archives.stuxiedev.com/) | Up | 100.00% | 100.00% | 99.47% | 639 ms |
 | StuxieDev Archives | [RoboStux v1](https://v1.robo.st/) | Up | 100.00% | 100.00% | 100.00% | 954 ms |
