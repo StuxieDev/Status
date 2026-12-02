@@ -22,25 +22,25 @@ Updated by GitHup whenever the status page is rebuilt (hourly, and when a status
 
 | Group | Monitor | Status | Uptime (24 h) | Uptime (7 d) | Uptime (30 d) | Response time (24 h) |
 | ----- | ------- | ------ | ------------- | ------------ | ------------- | -------------------- |
-| | [StuxieDev](https://stuxie.dev/) | Up | 100.00% | 99.32% | 99.10% | 748 ms |
-| | [StuxieDev Media CDN](https://global.media.stuxie.dev/icon.png) | Up | 100.00% | 100.00% | 100.00% | 214 ms |
-| | [StuxieDev Links](https://links.stuxie.dev/) | Up | 100.00% | 100.00% | 99.21% | 356 ms |
-| | [StuxieDev Social](https://social.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 1221 ms |
-| | [Get your own Kat](https://kat.stuxie.dev/kat.js) | Up | 100.00% | 100.00% | 99.03% | 263 ms |
-| Projects | [Projects](https://projects.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 160 ms |
-| Projects | [TIGHC](https://tighc.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 171 ms |
+| | [StuxieDev](https://stuxie.dev/) | Up | 100.00% | 99.25% | 99.21% | 787 ms |
+| | [StuxieDev Media CDN](https://global.media.stuxie.dev/icon.png) | Up | 100.00% | 100.00% | 100.00% | 216 ms |
+| | [StuxieDev Links](https://links.stuxie.dev/) | Up | 100.00% | 100.00% | 99.22% | 318 ms |
+| | [StuxieDev Social](https://social.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 1291 ms |
+| | [Get your own Kat](https://kat.stuxie.dev/kat.js) | Up | 100.00% | 100.00% | 99.04% | 227 ms |
+| Projects | [Projects](https://projects.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 174 ms |
+| Projects | [TIGHC](https://tighc.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 169 ms |
 | Projects | [TS4RLS](https://ts4rls.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 195 ms |
-| Projects | [TWRAR](https://twrar.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 153 ms |
-| Projects | [SNAIRK](https://snairk.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 188 ms |
-| Projects | [Fluxer.Music](https://fluxer.music/api/health) | Up | 100.00% | 100.00% | 100.00% | 596 ms |
-| Projects | [Setup.Fluxer.Now](https://setup.fluxer.now/api/health) | Up | 100.00% | 100.00% | 100.00% | 832 ms |
-| Projects | [Fluxer.Life](https://fluxer.life/api/health) | Up | 100.00% | 100.00% | 100.00% | 657 ms |
-| Projects | [Fluxer.Dad](https://fluxer.dad/api/health) | Up | 100.00% | 100.00% | 100.00% | 601 ms |
-| StuxieDev Archives | [archives.stuxie.dev](https://archives.stuxie.dev/) | Up | 100.00% | 100.00% | 99.36% | 564 ms |
-| StuxieDev Archives | [archives.stuxiedev.com](https://archives.stuxiedev.com/) | Up | 100.00% | 100.00% | 99.48% | 624 ms |
-| StuxieDev Archives | [RoboStux v1](https://v1.robo.st/) | Up | 100.00% | 100.00% | 100.00% | 942 ms |
-| StuxieDev Archives | [RoboStux v2](https://v2.robo.st/) | Up | 100.00% | 100.00% | 100.00% | 712 ms |
-| StuxieDev Archives | [RoboStux v3](https://v3.robo.st/) | Up | 100.00% | 100.00% | 100.00% | 781 ms |
+| Projects | [TWRAR](https://twrar.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 149 ms |
+| Projects | [SNAIRK](https://snairk.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 180 ms |
+| Projects | [Fluxer.Music](https://fluxer.music/api/health) | Up | 100.00% | 100.00% | 100.00% | 678 ms |
+| Projects | [Setup.Fluxer.Now](https://setup.fluxer.now/api/health) | Up | 100.00% | 100.00% | 100.00% | 793 ms |
+| Projects | [Fluxer.Life](https://fluxer.life/api/health) | Up | 100.00% | 100.00% | 100.00% | 672 ms |
+| Projects | [Fluxer.Dad](https://fluxer.dad/api/health) | Up | 100.00% | 100.00% | 100.00% | 585 ms |
+| StuxieDev Archives | [archives.stuxie.dev](https://archives.stuxie.dev/) | Up | 100.00% | 100.00% | 99.34% | 568 ms |
+| StuxieDev Archives | [archives.stuxiedev.com](https://archives.stuxiedev.com/) | Up | 100.00% | 100.00% | 99.47% | 639 ms |
+| StuxieDev Archives | [RoboStux v1](https://v1.robo.st/) | Up | 100.00% | 100.00% | 100.00% | 954 ms |
+| StuxieDev Archives | [RoboStux v2](https://v2.robo.st/) | Up | 100.00% | 100.00% | 100.00% | 693 ms |
+| StuxieDev Archives | [RoboStux v3](https://v3.robo.st/) | Up | 100.00% | 100.00% | 100.00% | 862 ms |
 <!-- githup:end -->
 
 ## What's monitored
