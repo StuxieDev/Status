@@ -95,8 +95,11 @@ groups:
       - name: Fluxer.Dad
         url: https://fluxer.dad/api/health
         description: A fan-made pet-the-founder page for Fluxer
-      # Stoots' documentation (GitHub Pages). The Stoots website (stoots.stuxie.dev/api/health, which answers in every
-      # mode) joins once its hosting is set up.
+      # Checks /api/health, which answers 200 {"status":"ok"} in every mode, coming soon included.
+      - name: Stoots Website
+        url: https://stoots.stuxie.dev/api/health
+        description: The website for Stoots, StuxieDev's fediverse server (coming soon)
+      # Stoots' documentation (GitHub Pages).
       - name: Stoots Docs
         url: https://docs.stoots.stuxie.dev/
         description: The documentation for Stoots, StuxieDev's fediverse server
