@@ -4,6 +4,14 @@ All notable changes to StuxieDev's status page (status.stuxie.dev) are documente
 v26.10.23 this project uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`, the UTC release date, with `-1`, `-2`…
 for later releases the same day); earlier releases used [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v26.12.18
+
+### Added
+
+- **fluxer.name verification**: every page lists StuxieDev's fluxer.name profile card at all three of its addresses
+  (fluxer.name/stuxiedev, stuxiedev.fluxer.name and name.stuxie.dev) as `<link rel="me">`, through GitHup's new
+  `site.rel_me` setting, so the card can mark status.stuxie.dev as verified.
+
 ## v26.12.10
 
 ### Changed
