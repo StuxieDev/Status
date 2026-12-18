@@ -41,10 +41,12 @@ Updated by GitHup whenever the status page is rebuilt (hourly, and when a status
 
 Regularly, GitHup checks each monitor in [`.githup.yml`](.githup.yml). The workflow asks GitHub for a check every 5 minutes, but GitHub runs scheduled workflows best-effort and often less often, so the status page shows the real rhythm it measured ("checked about every … (last 24 h)"). When a run starts late, it checks up to 4 times, 5 minutes apart, to fill the gap:
 
-- **StuxieDev**, the **StuxieDev media CDN**, **StuxieDev Links** and **StuxieDev Social**, at the top of the page
-- **Projects:** the projects hub (projects.stuxie.dev), TIGHC, TS4RLS, TWRAR, SNAIRK, Fluxer.Music, Setup.Fluxer.Now, Fluxer.Life, Fluxer.Dad, the Stoots website and the Stoots docs
-- **StuxieDev Archives:** archives.stuxie.dev and archives.stuxiedev.com. The archived RoboStux websites
-  (v1, v2 and v3.robo.st) are monitored by [RoboStux's own status page](https://status.robo.st), not here
+- **Featured:** Get your own Kat and Fluxer.Life
+- **StuxieDev:** the StuxieDev website, the StuxieDev media CDN, StuxieDev Links, StuxieDev Social, and the StuxieDev
+  Archives (archives.stuxie.dev and archives.stuxiedev.com). The archived RoboStux websites (v1, v2 and v3.robo.st)
+  are monitored by [RoboStux's own status page](https://status.robo.st), not here
+- **Fluxer Projects** (closed by default): Fluxer.Music, Setup.Fluxer.Now and Fluxer.Dad
+- **Other Projects:** the projects hub (projects.stuxie.dev), TIGHC, TS4RLS, TWRAR, SNAIRK, the Stoots website and the Stoots docs
 - **Related:** links to [RoboStux](https://robo.st) and [its own status page](https://status.robo.st). They are plain links, not monitored here, and are left out of the table above
 
 To add a site, add a monitor to the right group there (or a new group). A group can also hold `links:` instead of monitors, for sites that should be listed but not checked.
