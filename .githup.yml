@@ -13,6 +13,12 @@ site:
   # StuxieDev's pixel kat (kat.stuxie.dev) follows the pointer on every page, with a "Your kat" switcher in the footer,
   # as on stuxie.dev: the bi kat by default.
   kat: true
+  # StuxieDev's fluxer.name profile card, at all three of its addresses: GitHup lists them as <link rel="me"> on every
+  # page, so the card can mark status.stuxie.dev as verified.
+  rel_me:
+    - https://fluxer.name/stuxiedev
+    - https://stuxiedev.fluxer.name
+    - https://name.stuxie.dev
   footer_links:
     - label: StuxieDev
       url: https://stuxie.dev/
