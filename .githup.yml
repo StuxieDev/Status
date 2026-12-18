@@ -102,6 +102,7 @@ groups:
 
   - name: Other Projects
     description: StuxieDev's project hub and its other project sites.
+    collapsed: true
     monitors:
       - name: Projects
         url: https://projects.stuxie.dev/
@@ -129,6 +130,7 @@ groups:
 
   - name: Related
     description: Related projects. These are plain links, not monitored here.
+    collapsed: true
     links:
       - name: RoboStux
         url: https://robo.st
