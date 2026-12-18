@@ -51,8 +51,8 @@ Regularly, GitHup checks each monitor in [`.githup.yml`](.githup.yml). The workf
   Archives (archives.stuxie.dev and archives.stuxiedev.com). The archived RoboStux websites (v1, v2 and v3.robo.st)
   are monitored by [RoboStux's own status page](https://status.robo.st), not here
 - **Fluxer Projects** (closed by default): Fluxer.Music, Setup.Fluxer.Now and Fluxer.Dad
-- **Other Projects:** the projects hub (projects.stuxie.dev), TIGHC, TS4RLS, TWRAR, SNAIRK, the Stoots website and the Stoots docs
-- **Related:** links to [RoboStux](https://robo.st) and [its own status page](https://status.robo.st). They are plain links, not monitored here, and are left out of the table above
+- **Other Projects** (closed by default): the projects hub (projects.stuxie.dev), TIGHC, TS4RLS, TWRAR, SNAIRK, the Stoots website and the Stoots docs
+- **Related** (closed by default): links to [RoboStux](https://robo.st) and [its own status page](https://status.robo.st). They are plain links, not monitored here, and are left out of the table above
 
 To add a site, add a monitor to the right group there (or a new group). A group can also hold `links:` instead of monitors, for sites that should be listed but not checked.
 

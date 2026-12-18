@@ -4,6 +4,13 @@ All notable changes to StuxieDev's status page (status.stuxie.dev) are documente
 v26.10.23 this project uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`, the UTC release date, with `-1`, `-2`…
 for later releases the same day); earlier releases used [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v26.12.18-4
+
+### Changed
+
+- **Other Projects and Related start closed**, like Fluxer Projects, so only Featured and StuxieDev are open by
+  default. A closed group still opens itself while one of its monitors is down or degraded.
+
 ## v26.12.18-3
 
 ### Changed
