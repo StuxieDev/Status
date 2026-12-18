@@ -4,6 +4,21 @@ All notable changes to StuxieDev's status page (status.stuxie.dev) are documente
 v26.10.23 this project uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`, the UTC release date, with `-1`, `-2`…
 for later releases the same day); earlier releases used [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v26.12.18-3
+
+### Changed
+
+- **New Featured group** at the top of the page, with Get your own Kat and Fluxer.Life.
+- **New StuxieDev group**: the StuxieDev website, media CDN, StuxieDev Links and StuxieDev Social (previously
+  ungrouped) and the two StuxieDev Archives monitors. Every monitor is now in a group.
+- **Fluxer Projects** now holds Fluxer.Music, Setup.Fluxer.Now and Fluxer.Dad, since Fluxer.Life moved to Featured.
+- Every monitor keeps its slug, so history and incidents carry over.
+
+### Removed
+
+- **The StuxieDev Archives group**: its monitors are in the StuxieDev group now. Its anchor `#g-stuxiedev-archives`
+  is gone.
+
 ## v26.12.18-2
 
 ### Changed

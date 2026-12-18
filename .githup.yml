@@ -37,29 +37,46 @@ defaults:
   retries: 2
   max_response_time: 15000  # ms; GitHup's default. Slower (but otherwise good) answers show as degraded
 
-# Ungrouped monitors are listed first.
-monitors:
-  # The kat script other sites load (kat.stuxie.dev); its slug, get-your-own-kat, is the Projects card's data-monitor.
-  - name: Get your own Kat
-    url: https://kat.stuxie.dev/kat.js
-    description: StuxieDev's pixel kat, for any site, at kat.stuxie.dev
-  - name: StuxieDev
-    url: https://stuxie.dev/
-    description: The StuxieDev website
-  - name: StuxieDev Media CDN
-    url: https://global.media.stuxie.dev/icon.png
-    description: Shared logos and images used across every StuxieDev site
-  - name: StuxieDev Links
-    url: https://links.stuxie.dev/
-    description: Every place to find StuxieDev, on one screen
-  # social.stuxie.dev redirects to @stuxiedev's profile; its slug, stuxiedev-social, is the Projects card's data-monitor.
-  - name: StuxieDev Social
-    url: https://social.stuxie.dev/
-    description: StuxieDev's Fediverse server, home of @stuxiedev@stuxie.dev
-
-# Monitors are grouped into sections on the page, each with a combined status.
+# Every monitor is in a group; each section shows a combined status.
 # Slugs come from the names, so moving a monitor between groups keeps its history.
 groups:
+  - name: Featured
+    description: Get your own Kat and StuxieDev's newest project.
+    monitors:
+      # The kat script other sites load (kat.stuxie.dev); its slug, get-your-own-kat, is the Projects card's data-monitor.
+      - name: Get your own Kat
+        url: https://kat.stuxie.dev/kat.js
+        description: StuxieDev's pixel kat, for any site, at kat.stuxie.dev
+      # Checks /api/health, which answers 200 {"status":"ok"} in every mode, coming soon included. Its slug, fluxer-life,
+      # is ready for the Projects card's data-monitor once the site is live.
+      - name: Fluxer.Life
+        url: https://fluxer.life/api/health
+        description: A joke life-status page for Fluxer users (coming soon)
+
+  - name: StuxieDev
+    description: The StuxieDev website, its media CDN, links page and Fediverse server, and the StuxieDev Archives.
+    monitors:
+      - name: StuxieDev
+        url: https://stuxie.dev/
+        description: The StuxieDev website
+      - name: StuxieDev Media CDN
+        url: https://global.media.stuxie.dev/icon.png
+        description: Shared logos and images used across every StuxieDev site
+      - name: StuxieDev Links
+        url: https://links.stuxie.dev/
+        description: Every place to find StuxieDev, on one screen
+      # social.stuxie.dev redirects to @stuxiedev's profile; its slug, stuxiedev-social, is the Projects card's data-monitor.
+      - name: StuxieDev Social
+        url: https://social.stuxie.dev/
+        description: StuxieDev's Fediverse server, home of @stuxiedev@stuxie.dev
+      - name: archives.stuxie.dev
+        url: https://archives.stuxie.dev/
+        description: The StuxieDev Archives
+      - name: archives.stuxiedev.com
+        url: https://archives.stuxiedev.com/
+        description: The StuxieDev Archives, on its second domain
+      # The archived RoboStux websites (v1, v2 and v3.robo.st) belong to RoboStux's own status page, not here.
+
   - name: Fluxer Projects
     description: StuxieDev's sites for the Fluxer chat app and its community.
     collapsed: true
@@ -77,11 +94,6 @@ groups:
         slug: fluxer-now
         url: https://setup.fluxer.now/api/health
         description: Guides for moving from Discord to Fluxer, made by StuxieDev for FluxerHost
-      # Checks /api/health, which answers 200 {"status":"ok"} in every mode, coming soon included. Its slug, fluxer-life,
-      # is ready for the Projects card's data-monitor once the site is live.
-      - name: Fluxer.Life
-        url: https://fluxer.life/api/health
-        description: A joke life-status page for Fluxer users (coming soon)
       # Checks /api/health, which answers 200 {"status":"ok"} with the version. Its slug, fluxer-dad, is the Projects
       # card's data-monitor.
       - name: Fluxer.Dad
@@ -114,17 +126,6 @@ groups:
       - name: Stoots Docs
         url: https://docs.stoots.stuxie.dev/
         description: The documentation for Stoots, StuxieDev's fediverse server
-
-  - name: StuxieDev Archives
-    description: A stable frame around StuxieDev's retired sites, reachable on four domains.
-    monitors:
-      - name: archives.stuxie.dev
-        url: https://archives.stuxie.dev/
-        description: The StuxieDev Archives
-      - name: archives.stuxiedev.com
-        url: https://archives.stuxiedev.com/
-        description: The StuxieDev Archives, on its second domain
-      # The archived RoboStux websites (v1, v2 and v3.robo.st) belong to RoboStux's own status page, not here.
 
   - name: Related
     description: Related projects. These are plain links, not monitored here.
