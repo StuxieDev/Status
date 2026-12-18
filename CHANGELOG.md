@@ -4,6 +4,14 @@ All notable changes to StuxieDev's status page (status.stuxie.dev) are documente
 v26.10.23 this project uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`, the UTC release date, with `-1`, `-2`…
 for later releases the same day); earlier releases used [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v26.12.18-1
+
+### Removed
+
+- **The archived RoboStux websites are no longer monitored here**: v1.robo.st, v2.robo.st and v3.robo.st belong to
+  RoboStux's own status page (status.robo.st), which already checks them. The StuxieDev Archives group now has just
+  archives.stuxie.dev and archives.stuxiedev.com.
+
 ## v26.12.18
 
 ### Added
