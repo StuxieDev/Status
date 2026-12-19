@@ -22,24 +22,24 @@ Updated by GitHup whenever the status page is rebuilt (hourly, and when a status
 
 | Group | Monitor | Status | Uptime (24 h) | Uptime (7 d) | Uptime (30 d) | Response time (24 h) |
 | ----- | ------- | ------ | ------------- | ------------ | ------------- | -------------------- |
-| Featured | [Get your own Kat](https://kat.stuxie.dev/kat.js) | Up | 100.00% | 100.00% | 99.30% | 271 ms |
-| Featured | [Fluxer.Life](https://fluxer.life/api/health) | Up | 100.00% | 100.00% | 100.00% | 746 ms |
-| StuxieDev | [StuxieDev](https://stuxie.dev/) | Up | 100.00% | 100.00% | 99.13% | 1582 ms |
-| StuxieDev | [StuxieDev Media CDN](https://global.media.stuxie.dev/icon.png) | Up | 100.00% | 100.00% | 100.00% | 232 ms |
-| StuxieDev | [StuxieDev Links](https://links.stuxie.dev/) | Up | 100.00% | 100.00% | 99.30% | 731 ms |
-| StuxieDev | [StuxieDev Social](https://social.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 1000 ms |
-| StuxieDev | [archives.stuxie.dev](https://archives.stuxie.dev/) | Up | 100.00% | 100.00% | 99.30% | 625 ms |
-| StuxieDev | [archives.stuxiedev.com](https://archives.stuxiedev.com/) | Up | 100.00% | 100.00% | 99.30% | 642 ms |
-| Fluxer Projects | [Fluxer.Music](https://fluxer.music/api/health) | Up | 100.00% | 100.00% | 100.00% | 1003 ms |
-| Fluxer Projects | [Setup.Fluxer.Now](https://setup.fluxer.now/api/health) | Up | 100.00% | 100.00% | 100.00% | 1233 ms |
-| Fluxer Projects | [Fluxer.Dad](https://fluxer.dad/api/health) | Up | 100.00% | 100.00% | 100.00% | 1007 ms |
-| Other Projects | [Projects](https://projects.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 156 ms |
-| Other Projects | [TIGHC](https://tighc.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 177 ms |
-| Other Projects | [TS4RLS](https://ts4rls.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 139 ms |
-| Other Projects | [TWRAR](https://twrar.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 141 ms |
-| Other Projects | [SNAIRK](https://snairk.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 150 ms |
-| Other Projects | [Stoots Website](https://stoots.stuxie.dev/api/health) | Up | 100.00% | 100.00% | 100.00% | 1256 ms |
-| Other Projects | [Stoots Docs](https://docs.stoots.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 144 ms |
+| Featured | [Get your own Kat](https://kat.stuxie.dev/kat.js) | Up | 100.00% | 100.00% | 99.30% | 258 ms |
+| Featured | [Fluxer.Life](https://fluxer.life/api/health) | Up | 100.00% | 100.00% | 100.00% | 672 ms |
+| StuxieDev | [StuxieDev](https://stuxie.dev/) | Up | 100.00% | 100.00% | 99.13% | 2141 ms |
+| StuxieDev | [StuxieDev Media CDN](https://global.media.stuxie.dev/icon.png) | Up | 100.00% | 100.00% | 100.00% | 213 ms |
+| StuxieDev | [StuxieDev Links](https://links.stuxie.dev/) | Up | 100.00% | 100.00% | 99.30% | 767 ms |
+| StuxieDev | [StuxieDev Social](https://social.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 958 ms |
+| StuxieDev | [archives.stuxie.dev](https://archives.stuxie.dev/) | Up | 100.00% | 100.00% | 99.30% | 580 ms |
+| StuxieDev | [archives.stuxiedev.com](https://archives.stuxiedev.com/) | Up | 100.00% | 100.00% | 99.30% | 635 ms |
+| Fluxer Projects | [Fluxer.Music](https://fluxer.music/api/health) | Up | 100.00% | 100.00% | 100.00% | 690 ms |
+| Fluxer Projects | [Setup.Fluxer.Now](https://setup.fluxer.now/api/health) | Up | 100.00% | 100.00% | 100.00% | 1787 ms |
+| Fluxer Projects | [Fluxer.Dad](https://fluxer.dad/api/health) | Up | 100.00% | 100.00% | 100.00% | 1561 ms |
+| Other Projects | [Projects](https://projects.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 141 ms |
+| Other Projects | [TIGHC](https://tighc.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 159 ms |
+| Other Projects | [TS4RLS](https://ts4rls.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 134 ms |
+| Other Projects | [TWRAR](https://twrar.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 137 ms |
+| Other Projects | [SNAIRK](https://snairk.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 148 ms |
+| Other Projects | [Stoots Website](https://stoots.stuxie.dev/api/health) | Up | 100.00% | 100.00% | 100.00% | 1815 ms |
+| Other Projects | [Stoots Docs](https://docs.stoots.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 133 ms |
 <!-- githup:end -->
 
 ## What's monitored
