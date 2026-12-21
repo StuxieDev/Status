@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1797869057,
+ "updated": 1797869357,
  "name": "StuxieDev Status",
  "status": "up",
  "monitors": [
@@ -11,8 +11,8 @@
    "url": "https://kat.stuxie.dev/kat.js",
    "status": "up",
    "code": 200,
-   "ms": 162,
-   "checked_at": 1797869056,
+   "ms": 151,
+   "checked_at": 1797869356,
    "last_change": {
     "at": 1795224427,
     "from": "down",
@@ -22,21 +22,21 @@
     "24h": 100.0,
     "7d": 100.0,
     "30d": 100.0,
-    "90d": 99.434,
-    "all": 99.434
+    "90d": 99.435,
+    "all": 99.435
    },
    "avg_ms": {
-    "24h": 191,
+    "24h": 190,
     "7d": 205,
     "30d": 193,
     "90d": 220,
     "all": 220
    },
    "totals": {
-    "checks": 884,
-    "available": 879,
-    "ms_sum": 193646,
-    "ms_n": 879,
+    "checks": 885,
+    "available": 880,
+    "ms_sum": 193797,
+    "ms_n": 880,
     "first": 1794332665
    },
    "incident": null
@@ -47,8 +47,8 @@
    "url": "https://fluxer.life/api/health",
    "status": "up",
    "code": 200,
-   "ms": 756,
-   "checked_at": 1797869056,
+   "ms": 568,
+   "checked_at": 1797869356,
    "last_change": {
     "at": 1795721648,
     "from": null,
@@ -62,17 +62,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 677,
-    "7d": 705,
+    "24h": 674,
+    "7d": 704,
     "30d": 698,
     "90d": 698,
     "all": 698
    },
    "totals": {
-    "checks": 472,
-    "available": 472,
-    "ms_sum": 329537,
-    "ms_n": 472,
+    "checks": 473,
+    "available": 473,
+    "ms_sum": 330105,
+    "ms_n": 473,
     "first": 1795721648
    },
    "incident": null
@@ -83,8 +83,8 @@
    "url": "https://stuxie.dev/",
    "status": "up",
    "code": 200,
-   "ms": 681,
-   "checked_at": 1797869056,
+   "ms": 803,
+   "checked_at": 1797869356,
    "last_change": {
     "at": 1795707218,
     "from": "down",
@@ -93,22 +93,22 @@
    "uptime": {
     "24h": 100.0,
     "7d": 100.0,
-    "30d": 99.83,
-    "90d": 97.13,
-    "all": 97.13
+    "30d": 99.831,
+    "90d": 97.131,
+    "all": 97.131
    },
    "avg_ms": {
-    "24h": 1104,
-    "7d": 1184,
+    "24h": 1094,
+    "7d": 1181,
     "30d": 854,
-    "90d": 6218,
-    "all": 6218
+    "90d": 6216,
+    "all": 6216
    },
    "totals": {
-    "checks": 2335,
-    "available": 2268,
-    "ms_sum": 14103012,
-    "ms_n": 2268,
+    "checks": 2336,
+    "available": 2269,
+    "ms_sum": 14103815,
+    "ms_n": 2269,
     "first": 1790860658
    },
    "incident": null
@@ -119,8 +119,8 @@
    "url": "https://global.media.stuxie.dev/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 291,
-   "checked_at": 1797869056,
+   "ms": 113,
+   "checked_at": 1797869356,
    "last_change": {
     "at": 1790860658,
     "from": null,
@@ -134,17 +134,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 206,
-    "7d": 212,
+    "24h": 203,
+    "7d": 211,
     "30d": 213,
     "90d": 272,
     "all": 272
    },
    "totals": {
-    "checks": 2359,
-    "available": 2359,
-    "ms_sum": 642436,
-    "ms_n": 2359,
+    "checks": 2360,
+    "available": 2360,
+    "ms_sum": 642549,
+    "ms_n": 2360,
     "first": 1790860658
    },
    "incident": null
@@ -155,8 +155,8 @@
    "url": "https://links.stuxie.dev/",
    "status": "up",
    "code": 200,
-   "ms": 558,
-   "checked_at": 1797869056,
+   "ms": 564,
+   "checked_at": 1797869356,
    "last_change": {
     "at": 1795224427,
     "from": "down",
@@ -166,8 +166,8 @@
     "24h": 100.0,
     "7d": 100.0,
     "30d": 100.0,
-    "90d": 99.5,
-    "all": 99.5
+    "90d": 99.501,
+    "all": 99.501
    },
    "avg_ms": {
     "24h": 591,
@@ -177,10 +177,10 @@
     "all": 450
    },
    "totals": {
-    "checks": 1002,
-    "available": 997,
-    "ms_sum": 448662,
-    "ms_n": 997,
+    "checks": 1003,
+    "available": 998,
+    "ms_sum": 449226,
+    "ms_n": 998,
     "first": 1793997143
    },
    "incident": null
@@ -191,8 +191,8 @@
    "url": "https://social.stuxie.dev/",
    "status": "up",
    "code": 200,
-   "ms": 1101,
-   "checked_at": 1797869056,
+   "ms": 1079,
+   "checked_at": 1797869356,
    "last_change": {
     "at": 1795302452,
     "from": null,
@@ -206,17 +206,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 924,
+    "24h": 929,
     "7d": 947,
     "30d": 959,
     "90d": 959,
     "all": 959
    },
    "totals": {
-    "checks": 607,
-    "available": 607,
-    "ms_sum": 582241,
-    "ms_n": 607,
+    "checks": 608,
+    "available": 608,
+    "ms_sum": 583320,
+    "ms_n": 608,
     "first": 1795302452
    },
    "incident": null
@@ -227,8 +227,8 @@
    "url": "https://archives.stuxie.dev/",
    "status": "up",
    "code": 200,
-   "ms": 560,
-   "checked_at": 1797869056,
+   "ms": 511,
+   "checked_at": 1797869356,
    "last_change": {
     "at": 1795224428,
     "from": "down",
@@ -238,21 +238,21 @@
     "24h": 100.0,
     "7d": 100.0,
     "30d": 100.0,
-    "90d": 99.271,
-    "all": 99.271
+    "90d": 99.272,
+    "all": 99.272
    },
    "avg_ms": {
-    "24h": 976,
+    "24h": 961,
     "7d": 635,
     "30d": 587,
     "90d": 826,
     "all": 826
    },
    "totals": {
-    "checks": 2335,
-    "available": 2318,
-    "ms_sum": 1914991,
-    "ms_n": 2318,
+    "checks": 2336,
+    "available": 2319,
+    "ms_sum": 1915502,
+    "ms_n": 2319,
     "first": 1790860658
    },
    "incident": null
@@ -263,8 +263,8 @@
    "url": "https://archives.stuxiedev.com/",
    "status": "up",
    "code": 200,
-   "ms": 685,
-   "checked_at": 1797869056,
+   "ms": 737,
+   "checked_at": 1797869356,
    "last_change": {
     "at": 1795224428,
     "from": "down",
@@ -278,17 +278,17 @@
     "all": 99.657
    },
    "avg_ms": {
-    "24h": 590,
+    "24h": 595,
     "7d": 627,
     "30d": 626,
     "90d": 757,
     "all": 757
    },
    "totals": {
-    "checks": 2335,
-    "available": 2327,
-    "ms_sum": 1761998,
-    "ms_n": 2327,
+    "checks": 2336,
+    "available": 2328,
+    "ms_sum": 1762735,
+    "ms_n": 2328,
     "first": 1790860658
    },
    "incident": null
@@ -299,8 +299,8 @@
    "url": "https://fluxer.music/api/health",
    "status": "up",
    "code": 200,
-   "ms": 879,
-   "checked_at": 1797869056,
+   "ms": 609,
+   "checked_at": 1797869356,
    "last_change": {
     "at": 1795363942,
     "from": null,
@@ -314,17 +314,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 1101,
-    "7d": 788,
+    "24h": 1086,
+    "7d": 787,
     "30d": 730,
     "90d": 730,
     "all": 730
    },
    "totals": {
-    "checks": 562,
-    "available": 562,
-    "ms_sum": 410479,
-    "ms_n": 562,
+    "checks": 563,
+    "available": 563,
+    "ms_sum": 411088,
+    "ms_n": 563,
     "first": 1795363942
    },
    "incident": null
@@ -335,8 +335,8 @@
    "url": "https://setup.fluxer.now/api/health",
    "status": "up",
    "code": 200,
-   "ms": 471,
-   "checked_at": 1797869056,
+   "ms": 469,
+   "checked_at": 1797869356,
    "last_change": {
     "at": 1795706618,
     "from": null,
@@ -350,17 +350,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 1052,
-    "7d": 1051,
+    "24h": 1034,
+    "7d": 1048,
     "30d": 800,
     "90d": 800,
     "all": 800
    },
    "totals": {
-    "checks": 477,
-    "available": 477,
-    "ms_sum": 381805,
-    "ms_n": 477,
+    "checks": 478,
+    "available": 478,
+    "ms_sum": 382274,
+    "ms_n": 478,
     "first": 1795706618
    },
    "incident": null
@@ -371,8 +371,8 @@
    "url": "https://fluxer.dad/api/health",
    "status": "up",
    "code": 200,
-   "ms": 458,
-   "checked_at": 1797869057,
+   "ms": 475,
+   "checked_at": 1797869357,
    "last_change": {
     "at": 1796003652,
     "from": null,
@@ -386,17 +386,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 856,
-    "7d": 948,
+    "24h": 844,
+    "7d": 946,
     "30d": 745,
     "90d": 745,
     "all": 745
    },
    "totals": {
-    "checks": 392,
-    "available": 392,
-    "ms_sum": 292149,
-    "ms_n": 392,
+    "checks": 393,
+    "available": 393,
+    "ms_sum": 292624,
+    "ms_n": 393,
     "first": 1796003652
    },
    "incident": null
@@ -407,8 +407,8 @@
    "url": "https://projects.stuxie.dev/",
    "status": "up",
    "code": 200,
-   "ms": 148,
-   "checked_at": 1797869057,
+   "ms": 130,
+   "checked_at": 1797869357,
    "last_change": {
     "at": 1791485469,
     "from": "down",
@@ -429,10 +429,10 @@
     "all": 196
    },
    "totals": {
-    "checks": 2359,
-    "available": 2355,
-    "ms_sum": 462456,
-    "ms_n": 2355,
+    "checks": 2360,
+    "available": 2356,
+    "ms_sum": 462586,
+    "ms_n": 2356,
     "first": 1790860658
    },
    "incident": null
@@ -443,8 +443,8 @@
    "url": "https://tighc.stuxie.dev/",
    "status": "up",
    "code": 200,
-   "ms": 152,
-   "checked_at": 1797869057,
+   "ms": 67,
+   "checked_at": 1797869357,
    "last_change": {
     "at": 1791485469,
     "from": "down",
@@ -458,17 +458,17 @@
     "all": 99.788
    },
    "avg_ms": {
-    "24h": 136,
+    "24h": 134,
     "7d": 147,
-    "30d": 153,
+    "30d": 152,
     "90d": 190,
     "all": 190
    },
    "totals": {
-    "checks": 2359,
-    "available": 2354,
-    "ms_sum": 447213,
-    "ms_n": 2354,
+    "checks": 2360,
+    "available": 2355,
+    "ms_sum": 447280,
+    "ms_n": 2355,
     "first": 1790860658
    },
    "incident": null
@@ -479,8 +479,8 @@
    "url": "https://ts4rls.stuxie.dev/",
    "status": "up",
    "code": 200,
-   "ms": 128,
-   "checked_at": 1797869057,
+   "ms": 153,
+   "checked_at": 1797869357,
    "last_change": {
     "at": 1791485469,
     "from": "down",
@@ -494,17 +494,17 @@
     "all": 99.788
    },
    "avg_ms": {
-    "24h": 125,
+    "24h": 126,
     "7d": 138,
     "30d": 151,
     "90d": 186,
     "all": 186
    },
    "totals": {
-    "checks": 2359,
-    "available": 2354,
-    "ms_sum": 438591,
-    "ms_n": 2354,
+    "checks": 2360,
+    "available": 2355,
+    "ms_sum": 438744,
+    "ms_n": 2355,
     "first": 1790860658
    },
    "incident": null
@@ -515,8 +515,8 @@
    "url": "https://twrar.stuxie.dev/",
    "status": "up",
    "code": 200,
-   "ms": 129,
-   "checked_at": 1797869057,
+   "ms": 159,
+   "checked_at": 1797869357,
    "last_change": {
     "at": 1791485469,
     "from": "down",
@@ -530,17 +530,17 @@
     "all": 99.745
    },
    "avg_ms": {
-    "24h": 128,
+    "24h": 129,
     "7d": 138,
     "30d": 131,
     "90d": 182,
     "all": 182
    },
    "totals": {
-    "checks": 2359,
-    "available": 2353,
-    "ms_sum": 427549,
-    "ms_n": 2353,
+    "checks": 2360,
+    "available": 2354,
+    "ms_sum": 427708,
+    "ms_n": 2354,
     "first": 1790860658
    },
    "incident": null
@@ -551,8 +551,8 @@
    "url": "https://snairk.stuxie.dev/",
    "status": "up",
    "code": 200,
-   "ms": 184,
-   "checked_at": 1797869057,
+   "ms": 238,
+   "checked_at": 1797869357,
    "last_change": {
     "at": 1791485469,
     "from": "down",
@@ -566,17 +566,17 @@
     "all": 99.74
    },
    "avg_ms": {
-    "24h": 126,
-    "7d": 142,
+    "24h": 130,
+    "7d": 143,
     "30d": 144,
     "90d": 188,
     "all": 188
    },
    "totals": {
-    "checks": 2315,
-    "available": 2309,
-    "ms_sum": 433119,
-    "ms_n": 2309,
+    "checks": 2316,
+    "available": 2310,
+    "ms_sum": 433357,
+    "ms_n": 2310,
     "first": 1790959854
    },
    "incident": null
@@ -587,8 +587,8 @@
    "url": "https://stoots.stuxie.dev/api/health",
    "status": "up",
    "code": 200,
-   "ms": 464,
-   "checked_at": 1797869057,
+   "ms": 481,
+   "checked_at": 1797869357,
    "last_change": {
     "at": 1796925540,
     "from": null,
@@ -602,17 +602,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 781,
-    "7d": 931,
-    "30d": 831,
-    "90d": 831,
-    "all": 831
+    "24h": 772,
+    "7d": 929,
+    "30d": 830,
+    "90d": 830,
+    "all": 830
    },
    "totals": {
-    "checks": 226,
-    "available": 226,
-    "ms_sum": 187855,
-    "ms_n": 226,
+    "checks": 227,
+    "available": 227,
+    "ms_sum": 188336,
+    "ms_n": 227,
     "first": 1796925540
    },
    "incident": null
@@ -623,8 +623,8 @@
    "url": "https://docs.stoots.stuxie.dev/",
    "status": "up",
    "code": 200,
-   "ms": 147,
-   "checked_at": 1797869057,
+   "ms": 80,
+   "checked_at": 1797869357,
    "last_change": {
     "at": 1796315122,
     "from": null,
@@ -638,17 +638,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 122,
-    "7d": 133,
+    "24h": 121,
+    "7d": 132,
     "30d": 138,
     "90d": 138,
     "all": 138
    },
    "totals": {
-    "checks": 382,
-    "available": 382,
-    "ms_sum": 52823,
-    "ms_n": 382,
+    "checks": 383,
+    "available": 383,
+    "ms_sum": 52903,
+    "ms_n": 383,
     "first": 1796315122
    },
    "incident": null
@@ -656,7 +656,7 @@
  ],
  "cadence": {
   "window": 86400,
-  "checks": 30,
-  "every": 2706
+  "checks": 31,
+  "every": 2626
  }
 }
