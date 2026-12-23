@@ -121,11 +121,11 @@ groups:
         description: The SNAIRK website
       # Checks /api/health, which answers 200 {"status":"ok"} in every mode.
       - name: Stoots Website
-        url: https://stoots.stuxie.dev/api/health
+        url: https://stoots.org/api/health
         description: The website for Stoots, StuxieDev's fediverse server
       # Stoots' documentation (GitHub Pages).
       - name: Stoots Docs
-        url: https://docs.stoots.stuxie.dev/
+        url: https://docs.stoots.org/
         description: The documentation for Stoots, StuxieDev's fediverse server
 
   - name: Related

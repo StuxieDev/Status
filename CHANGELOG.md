@@ -4,6 +4,14 @@ All notable changes to StuxieDev's status page (status.stuxie.dev) are documente
 v26.10.23 this project uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`, the UTC release date, with `-1`, `-2`…
 for later releases the same day); earlier releases used [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v26.12.23
+
+### Changed
+
+- **The Stoots monitors check its new addresses**: Stoots Website checks stoots.org/api/health and Stoots Docs
+  checks docs.stoots.org, instead of the old stoots.stuxie.dev addresses, which now redirect there. Their names and
+  slugs stay, so their history carries on.
+
 ## v26.12.18-4
 
 ### Changed
