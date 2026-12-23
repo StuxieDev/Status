@@ -1,9 +1,9 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1798018193,
+ "updated": 1798019431,
  "name": "StuxieDev Status",
- "status": "partial",
+ "status": "up",
  "monitors": [
   {
    "slug": "get-your-own-kat",
@@ -11,8 +11,8 @@
    "url": "https://kat.stuxie.dev/kat.js",
    "status": "up",
    "code": 200,
-   "ms": 88,
-   "checked_at": 1798018184,
+   "ms": 448,
+   "checked_at": 1798019429,
    "last_change": {
     "at": 1795224427,
     "from": "down",
@@ -26,17 +26,17 @@
     "all": 99.462
    },
    "avg_ms": {
-    "24h": 159,
-    "7d": 192,
-    "30d": 193,
+    "24h": 169,
+    "7d": 191,
+    "30d": 194,
     "90d": 218,
     "all": 218
    },
    "totals": {
-    "checks": 930,
-    "available": 925,
-    "ms_sum": 201225,
-    "ms_n": 925,
+    "checks": 931,
+    "available": 926,
+    "ms_sum": 201673,
+    "ms_n": 926,
     "first": 1794332665
    },
    "incident": null
@@ -45,81 +45,73 @@
    "slug": "fluxer-life",
    "name": "Fluxer.Life",
    "url": "https://fluxer.life/api/health",
-   "status": "down",
-   "code": 401,
-   "ms": 184,
-   "checked_at": 1798018184,
+   "status": "up",
+   "code": 200,
+   "ms": 665,
+   "checked_at": 1798019429,
    "last_change": {
-    "at": 1798017283,
-    "from": "up",
-    "to": "down"
+    "at": 1798019429,
+    "from": "down",
+    "to": "up"
    },
    "uptime": {
-    "24h": 85.714,
-    "7d": 98.039,
-    "30d": 99.227,
-    "90d": 99.227,
-    "all": 99.227
+    "24h": 86.206,
+    "7d": 98.029,
+    "30d": 99.229,
+    "90d": 99.229,
+    "all": 99.229
    },
    "avg_ms": {
-    "24h": 1400,
-    "7d": 765,
+    "24h": 1371,
+    "7d": 766,
     "30d": 726,
     "90d": 726,
     "all": 726
    },
    "totals": {
-    "checks": 518,
-    "available": 514,
-    "ms_sum": 373394,
-    "ms_n": 514,
+    "checks": 519,
+    "available": 515,
+    "ms_sum": 374059,
+    "ms_n": 515,
     "first": 1795721648
    },
-   "incident": {
-    "number": 96,
-    "url": "https://github.com/StuxieDev/Status/issues/96",
-    "opened": 1798017283
-   }
+   "incident": null
   },
   {
    "slug": "stuxiedev",
    "name": "StuxieDev",
    "url": "https://stuxie.dev/",
-   "status": "down",
-   "code": 401,
-   "ms": 211,
-   "checked_at": 1798018184,
+   "status": "up",
+   "code": 200,
+   "ms": 670,
+   "checked_at": 1798019429,
    "last_change": {
-    "at": 1798017283,
-    "from": "up",
-    "to": "down"
+    "at": 1798019429,
+    "from": "down",
+    "to": "up"
    },
    "uptime": {
-    "24h": 85.714,
-    "7d": 98.039,
-    "30d": 99.143,
-    "90d": 97.018,
-    "all": 97.018
+    "24h": 86.206,
+    "7d": 98.029,
+    "30d": 99.145,
+    "90d": 97.019,
+    "all": 97.019
    },
    "avg_ms": {
-    "24h": 1583,
-    "7d": 1292,
+    "24h": 1547,
+    "7d": 1294,
     "30d": 918,
-    "90d": 6133,
-    "all": 6133
+    "90d": 6130,
+    "all": 6130
    },
    "totals": {
-    "checks": 2381,
-    "available": 2310,
-    "ms_sum": 14166904,
-    "ms_n": 2310,
+    "checks": 2382,
+    "available": 2311,
+    "ms_sum": 14167574,
+    "ms_n": 2311,
     "first": 1790860658
    },
-   "incident": {
-    "number": 97,
-    "url": "https://github.com/StuxieDev/Status/issues/97",
-    "opened": 1798017283
-   }
+   "incident": null
   },
   {
    "slug": "stuxiedev-media-cdn",
@@ -127,8 +119,8 @@
    "url": "https://global.media.stuxie.dev/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 108,
-   "checked_at": 1798018184,
+   "ms": 348,
+   "checked_at": 1798019429,
    "last_change": {
     "at": 1790860658,
     "from": null,
@@ -142,17 +134,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 202,
-    "7d": 212,
-    "30d": 212,
+    "24h": 207,
+    "7d": 210,
+    "30d": 213,
     "90d": 271,
     "all": 271
    },
    "totals": {
-    "checks": 2413,
-    "available": 2413,
-    "ms_sum": 653750,
-    "ms_n": 2413,
+    "checks": 2414,
+    "available": 2414,
+    "ms_sum": 654098,
+    "ms_n": 2414,
     "first": 1790860658
    },
    "incident": null
@@ -161,41 +153,37 @@
    "slug": "stuxiedev-links",
    "name": "StuxieDev Links",
    "url": "https://links.stuxie.dev/",
-   "status": "down",
-   "code": 401,
-   "ms": 233,
-   "checked_at": 1798018184,
+   "status": "up",
+   "code": 200,
+   "ms": 697,
+   "checked_at": 1798019429,
    "last_change": {
-    "at": 1798017283,
-    "from": "up",
-    "to": "down"
+    "at": 1798019429,
+    "from": "down",
+    "to": "up"
    },
    "uptime": {
-    "24h": 85.714,
-    "7d": 98.039,
-    "30d": 99.315,
-    "90d": 99.141,
-    "all": 99.141
+    "24h": 86.206,
+    "7d": 98.029,
+    "30d": 99.316,
+    "90d": 99.142,
+    "all": 99.142
    },
    "avg_ms": {
-    "24h": 1046,
-    "7d": 604,
+    "24h": 1032,
+    "7d": 605,
     "30d": 438,
     "90d": 466,
     "all": 466
    },
    "totals": {
-    "checks": 1048,
-    "available": 1039,
-    "ms_sum": 484408,
-    "ms_n": 1039,
+    "checks": 1049,
+    "available": 1040,
+    "ms_sum": 485105,
+    "ms_n": 1040,
     "first": 1793997143
    },
-   "incident": {
-    "number": 98,
-    "url": "https://github.com/StuxieDev/Status/issues/98",
-    "opened": 1798017283
-   }
+   "incident": null
   },
   {
    "slug": "stuxiedev-social",
@@ -203,8 +191,8 @@
    "url": "https://social.stuxie.dev/",
    "status": "up",
    "code": 200,
-   "ms": 1186,
-   "checked_at": 1798018184,
+   "ms": 918,
+   "checked_at": 1798019429,
    "last_change": {
     "at": 1795302452,
     "from": null,
@@ -218,17 +206,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 987,
+    "24h": 985,
     "7d": 944,
     "30d": 957,
     "90d": 957,
     "all": 957
    },
    "totals": {
-    "checks": 661,
-    "available": 661,
-    "ms_sum": 632717,
-    "ms_n": 661,
+    "checks": 662,
+    "available": 662,
+    "ms_sum": 633635,
+    "ms_n": 662,
     "first": 1795302452
    },
    "incident": null
@@ -237,201 +225,181 @@
    "slug": "archives-stuxie-dev",
    "name": "archives.stuxie.dev",
    "url": "https://archives.stuxie.dev/",
-   "status": "down",
-   "code": 401,
-   "ms": 210,
-   "checked_at": 1798018184,
+   "status": "up",
+   "code": 200,
+   "ms": 793,
+   "checked_at": 1798019429,
    "last_change": {
-    "at": 1798017283,
-    "from": "up",
-    "to": "down"
+    "at": 1798019429,
+    "from": "down",
+    "to": "up"
    },
    "uptime": {
-    "24h": 85.714,
-    "7d": 98.039,
-    "30d": 99.315,
+    "24h": 86.206,
+    "7d": 98.029,
+    "30d": 99.316,
     "90d": 99.118,
     "all": 99.118
    },
    "avg_ms": {
-    "24h": 960,
-    "7d": 663,
+    "24h": 953,
+    "7d": 665,
     "30d": 607,
     "90d": 825,
     "all": 825
    },
    "totals": {
-    "checks": 2381,
-    "available": 2360,
-    "ms_sum": 1946671,
-    "ms_n": 2360,
+    "checks": 2382,
+    "available": 2361,
+    "ms_sum": 1947464,
+    "ms_n": 2361,
     "first": 1790860658
    },
-   "incident": {
-    "number": 99,
-    "url": "https://github.com/StuxieDev/Status/issues/99",
-    "opened": 1798017283
-   }
+   "incident": null
   },
   {
    "slug": "archives-stuxiedev-com",
    "name": "archives.stuxiedev.com",
    "url": "https://archives.stuxiedev.com/",
-   "status": "down",
-   "code": 401,
-   "ms": 185,
-   "checked_at": 1798018184,
+   "status": "up",
+   "code": 200,
+   "ms": 853,
+   "checked_at": 1798019429,
    "last_change": {
-    "at": 1798017283,
-    "from": "up",
-    "to": "down"
+    "at": 1798019429,
+    "from": "down",
+    "to": "up"
    },
    "uptime": {
-    "24h": 85.714,
-    "7d": 98.039,
-    "30d": 99.315,
+    "24h": 86.206,
+    "7d": 98.029,
+    "30d": 99.316,
     "90d": 99.496,
     "all": 99.496
    },
    "avg_ms": {
-    "24h": 667,
-    "7d": 641,
+    "24h": 674,
+    "7d": 640,
     "30d": 631,
     "90d": 755,
     "all": 755
    },
    "totals": {
-    "checks": 2381,
-    "available": 2369,
-    "ms_sum": 1789677,
-    "ms_n": 2369,
+    "checks": 2382,
+    "available": 2370,
+    "ms_sum": 1790530,
+    "ms_n": 2370,
     "first": 1790860658
    },
-   "incident": {
-    "number": 100,
-    "url": "https://github.com/StuxieDev/Status/issues/100",
-    "opened": 1798017283
-   }
+   "incident": null
   },
   {
    "slug": "fluxer-music",
    "name": "Fluxer.Music",
    "url": "https://fluxer.music/api/health",
-   "status": "down",
-   "code": 401,
-   "ms": 210,
-   "checked_at": 1798018184,
+   "status": "up",
+   "code": 200,
+   "ms": 676,
+   "checked_at": 1798019430,
    "last_change": {
-    "at": 1798017284,
-    "from": "up",
-    "to": "down"
+    "at": 1798019430,
+    "from": "down",
+    "to": "up"
    },
    "uptime": {
-    "24h": 85.714,
-    "7d": 98.039,
-    "30d": 99.315,
-    "90d": 99.342,
-    "all": 99.342
+    "24h": 86.206,
+    "7d": 98.029,
+    "30d": 99.316,
+    "90d": 99.343,
+    "all": 99.343
    },
    "avg_ms": {
-    "24h": 1026,
+    "24h": 1012,
     "7d": 810,
     "30d": 745,
     "90d": 740,
     "all": 740
    },
    "totals": {
-    "checks": 608,
-    "available": 604,
-    "ms_sum": 446771,
-    "ms_n": 604,
+    "checks": 609,
+    "available": 605,
+    "ms_sum": 447447,
+    "ms_n": 605,
     "first": 1795363942
    },
-   "incident": {
-    "number": 101,
-    "url": "https://github.com/StuxieDev/Status/issues/101",
-    "opened": 1798017284
-   }
+   "incident": null
   },
   {
    "slug": "fluxer-now",
    "name": "Setup.Fluxer.Now",
    "url": "https://setup.fluxer.now/api/health",
-   "status": "down",
-   "code": 401,
-   "ms": 212,
-   "checked_at": 1798018184,
+   "status": "up",
+   "code": 200,
+   "ms": 477,
+   "checked_at": 1798019430,
    "last_change": {
-    "at": 1798017284,
-    "from": "up",
-    "to": "down"
+    "at": 1798019430,
+    "from": "down",
+    "to": "up"
    },
    "uptime": {
-    "24h": 85.714,
-    "7d": 98.039,
-    "30d": 99.235,
-    "90d": 99.235,
-    "all": 99.235
+    "24h": 86.206,
+    "7d": 98.029,
+    "30d": 99.236,
+    "90d": 99.236,
+    "all": 99.236
    },
    "avg_ms": {
-    "24h": 914,
-    "7d": 1130,
-    "30d": 842,
-    "90d": 842,
-    "all": 842
+    "24h": 896,
+    "7d": 1133,
+    "30d": 841,
+    "90d": 841,
+    "all": 841
    },
    "totals": {
-    "checks": 523,
-    "available": 519,
-    "ms_sum": 436775,
-    "ms_n": 519,
+    "checks": 524,
+    "available": 520,
+    "ms_sum": 437252,
+    "ms_n": 520,
     "first": 1795706618
    },
-   "incident": {
-    "number": 102,
-    "url": "https://github.com/StuxieDev/Status/issues/102",
-    "opened": 1798017284
-   }
+   "incident": null
   },
   {
    "slug": "fluxer-dad",
    "name": "Fluxer.Dad",
    "url": "https://fluxer.dad/api/health",
-   "status": "down",
-   "code": 401,
-   "ms": 558,
-   "checked_at": 1798018185,
+   "status": "up",
+   "code": 200,
+   "ms": 582,
+   "checked_at": 1798019430,
    "last_change": {
-    "at": 1798017285,
-    "from": "up",
-    "to": "down"
+    "at": 1798019430,
+    "from": "down",
+    "to": "up"
    },
    "uptime": {
-    "24h": 85.714,
-    "7d": 98.039,
-    "30d": 99.086,
-    "90d": 99.086,
-    "all": 99.086
+    "24h": 86.206,
+    "7d": 98.029,
+    "30d": 99.088,
+    "90d": 99.088,
+    "all": 99.088
    },
    "avg_ms": {
-    "24h": 864,
-    "7d": 1029,
+    "24h": 853,
+    "7d": 1033,
     "30d": 793,
     "90d": 793,
     "all": 793
    },
    "totals": {
-    "checks": 438,
-    "available": 434,
-    "ms_sum": 344336,
-    "ms_n": 434,
+    "checks": 439,
+    "available": 435,
+    "ms_sum": 344918,
+    "ms_n": 435,
     "first": 1796003652
    },
-   "incident": {
-    "number": 103,
-    "url": "https://github.com/StuxieDev/Status/issues/103",
-    "opened": 1798017285
-   }
+   "incident": null
   },
   {
    "slug": "projects",
@@ -439,8 +407,8 @@
    "url": "https://projects.stuxie.dev/",
    "status": "up",
    "code": 200,
-   "ms": 195,
-   "checked_at": 1798018188,
+   "ms": 190,
+   "checked_at": 1798019430,
    "last_change": {
     "at": 1791485469,
     "from": "down",
@@ -454,17 +422,17 @@
     "all": 99.834
    },
    "avg_ms": {
-    "24h": 122,
+    "24h": 124,
     "7d": 142,
     "30d": 173,
     "90d": 195,
     "all": 195
    },
    "totals": {
-    "checks": 2413,
-    "available": 2409,
-    "ms_sum": 469079,
-    "ms_n": 2409,
+    "checks": 2414,
+    "available": 2410,
+    "ms_sum": 469269,
+    "ms_n": 2410,
     "first": 1790860658
    },
    "incident": null
@@ -475,8 +443,8 @@
    "url": "https://tighc.stuxie.dev/",
    "status": "up",
    "code": 200,
-   "ms": 149,
-   "checked_at": 1798018188,
+   "ms": 233,
+   "checked_at": 1798019430,
    "last_change": {
     "at": 1791485469,
     "from": "down",
@@ -490,17 +458,17 @@
     "all": 99.792
    },
    "avg_ms": {
-    "24h": 109,
+    "24h": 113,
     "7d": 142,
     "30d": 150,
     "90d": 188,
     "all": 188
    },
    "totals": {
-    "checks": 2413,
-    "available": 2408,
-    "ms_sum": 453555,
-    "ms_n": 2408,
+    "checks": 2414,
+    "available": 2409,
+    "ms_sum": 453788,
+    "ms_n": 2409,
     "first": 1790860658
    },
    "incident": null
@@ -511,8 +479,8 @@
    "url": "https://ts4rls.stuxie.dev/",
    "status": "up",
    "code": 200,
-   "ms": 162,
-   "checked_at": 1798018188,
+   "ms": 167,
+   "checked_at": 1798019430,
    "last_change": {
     "at": 1791485469,
     "from": "down",
@@ -526,17 +494,17 @@
     "all": 99.792
    },
    "avg_ms": {
-    "24h": 118,
+    "24h": 120,
     "7d": 135,
     "30d": 149,
     "90d": 185,
     "all": 185
    },
    "totals": {
-    "checks": 2413,
-    "available": 2408,
-    "ms_sum": 445263,
-    "ms_n": 2408,
+    "checks": 2414,
+    "available": 2409,
+    "ms_sum": 445430,
+    "ms_n": 2409,
     "first": 1790860658
    },
    "incident": null
@@ -547,8 +515,8 @@
    "url": "https://twrar.stuxie.dev/",
    "status": "up",
    "code": 200,
-   "ms": 144,
-   "checked_at": 1798018188,
+   "ms": 264,
+   "checked_at": 1798019430,
    "last_change": {
     "at": 1791485469,
     "from": "down",
@@ -562,17 +530,17 @@
     "all": 99.751
    },
    "avg_ms": {
-    "24h": 136,
-    "7d": 136,
+    "24h": 140,
+    "7d": 137,
     "30d": 131,
     "90d": 181,
     "all": 181
    },
    "totals": {
-    "checks": 2413,
-    "available": 2407,
-    "ms_sum": 434537,
-    "ms_n": 2407,
+    "checks": 2414,
+    "available": 2408,
+    "ms_sum": 434801,
+    "ms_n": 2408,
     "first": 1790860658
    },
    "incident": null
@@ -583,8 +551,8 @@
    "url": "https://snairk.stuxie.dev/",
    "status": "up",
    "code": 200,
-   "ms": 262,
-   "checked_at": 1798018188,
+   "ms": 200,
+   "checked_at": 1798019430,
    "last_change": {
     "at": 1791485469,
     "from": "down",
@@ -598,17 +566,17 @@
     "all": 99.746
    },
    "avg_ms": {
-    "24h": 139,
+    "24h": 140,
     "7d": 142,
     "30d": 145,
     "90d": 186,
     "all": 186
    },
    "totals": {
-    "checks": 2369,
-    "available": 2363,
-    "ms_sum": 440339,
-    "ms_n": 2363,
+    "checks": 2370,
+    "available": 2364,
+    "ms_sum": 440539,
+    "ms_n": 2364,
     "first": 1790959854
    },
    "incident": null
@@ -617,41 +585,37 @@
    "slug": "stoots-website",
    "name": "Stoots Website",
    "url": "https://stoots.stuxie.dev/api/health",
-   "status": "down",
-   "code": 401,
-   "ms": 449,
-   "checked_at": 1798018189,
+   "status": "up",
+   "code": 200,
+   "ms": 566,
+   "checked_at": 1798019430,
    "last_change": {
-    "at": 1798017289,
-    "from": "up",
-    "to": "down"
+    "at": 1798019430,
+    "from": "down",
+    "to": "up"
    },
    "uptime": {
-    "24h": 85.714,
-    "7d": 98.039,
-    "30d": 98.529,
-    "90d": 98.529,
-    "all": 98.529
+    "24h": 86.206,
+    "7d": 98.029,
+    "30d": 98.534,
+    "90d": 98.534,
+    "all": 98.534
    },
    "avg_ms": {
-    "24h": 860,
-    "7d": 1016,
-    "30d": 892,
-    "90d": 892,
-    "all": 892
+    "24h": 849,
+    "7d": 1019,
+    "30d": 891,
+    "90d": 891,
+    "all": 891
    },
    "totals": {
-    "checks": 272,
-    "available": 268,
-    "ms_sum": 239052,
-    "ms_n": 268,
+    "checks": 273,
+    "available": 269,
+    "ms_sum": 239618,
+    "ms_n": 269,
     "first": 1796925540
    },
-   "incident": {
-    "number": 104,
-    "url": "https://github.com/StuxieDev/Status/issues/104",
-    "opened": 1798017289
-   }
+   "incident": null
   },
   {
    "slug": "stoots-docs",
@@ -659,8 +623,8 @@
    "url": "https://docs.stoots.stuxie.dev/",
    "status": "up",
    "code": 200,
-   "ms": 227,
-   "checked_at": 1798018189,
+   "ms": 326,
+   "checked_at": 1798019430,
    "last_change": {
     "at": 1796315122,
     "from": null,
@@ -674,17 +638,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 126,
-    "7d": 130,
+    "24h": 132,
+    "7d": 131,
     "30d": 136,
     "90d": 136,
     "all": 136
    },
    "totals": {
-    "checks": 436,
-    "available": 436,
-    "ms_sum": 59195,
-    "ms_n": 436,
+    "checks": 437,
+    "available": 437,
+    "ms_sum": 59521,
+    "ms_n": 437,
     "first": 1796315122
    },
    "incident": null
@@ -692,7 +656,7 @@
  ],
  "cadence": {
   "window": 86400,
-  "checks": 32,
-  "every": 2633
+  "checks": 33,
+  "every": 2590
  }
 }
