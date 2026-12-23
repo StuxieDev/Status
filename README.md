@@ -38,8 +38,8 @@ Updated by GitHup whenever the status page is rebuilt (hourly, and when a status
 | Other Projects | [TS4RLS](https://ts4rls.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 120 ms |
 | Other Projects | [TWRAR](https://twrar.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 121 ms |
 | Other Projects | [SNAIRK](https://snairk.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 161 ms |
-| Other Projects | [Stoots Website](https://stoots.stuxie.dev/api/health) | Up | 88.88% | 98.11% | 98.59% | 815 ms |
-| Other Projects | [Stoots Docs](https://docs.stoots.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 143 ms |
+| Other Projects | [Stoots Website](https://stoots.org/api/health) | Up | 88.88% | 98.11% | 98.59% | 815 ms |
+| Other Projects | [Stoots Docs](https://docs.stoots.org/) | Up | 100.00% | 100.00% | 100.00% | 143 ms |
 <!-- githup:end -->
 
 ## What's monitored
