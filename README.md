@@ -22,24 +22,24 @@ Updated by GitHup whenever the status page is rebuilt (hourly, and when a status
 
 | Group | Monitor | Status | Uptime (24 h) | Uptime (7 d) | Uptime (30 d) | Response time (24 h) |
 | ----- | ------- | ------ | ------------- | ------------ | ------------- | -------------------- |
-| Featured | [Get your own Kat](https://kat.stuxie.dev/kat.js) | Up | 96.00% | 99.50% | 99.83% | 157 ms |
-| Featured | [Fluxer.Life](https://fluxer.life/api/health) | Up | 96.00% | 97.52% | 99.18% | 637 ms |
-| StuxieDev | [StuxieDev](https://stuxie.dev/) | Up | 96.00% | 97.52% | 99.18% | 711 ms |
-| StuxieDev | [StuxieDev Media CDN](https://global.media.stuxie.dev/icon.png) | Up | 100.00% | 100.00% | 100.00% | 185 ms |
-| StuxieDev | [StuxieDev Links](https://links.stuxie.dev/) | Up | 96.00% | 97.52% | 99.18% | 615 ms |
-| StuxieDev | [StuxieDev Social](https://social.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 862 ms |
-| StuxieDev | [archives.stuxie.dev](https://archives.stuxie.dev/) | Up | 96.00% | 97.52% | 99.18% | 514 ms |
-| StuxieDev | [archives.stuxiedev.com](https://archives.stuxiedev.com/) | Up | 96.00% | 97.52% | 99.18% | 602 ms |
-| Fluxer Projects | [Fluxer.Music](https://fluxer.music/api/health) | Up | 96.00% | 97.52% | 99.18% | 652 ms |
-| Fluxer Projects | [Setup.Fluxer.Now](https://setup.fluxer.now/api/health) | Up | 96.00% | 97.52% | 99.18% | 663 ms |
-| Fluxer Projects | [Fluxer.Dad](https://fluxer.dad/api/health) | Up | 96.00% | 97.52% | 99.06% | 526 ms |
-| Other Projects | [Projects](https://projects.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 135 ms |
-| Other Projects | [TIGHC](https://tighc.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 113 ms |
-| Other Projects | [TS4RLS](https://ts4rls.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 111 ms |
+| Featured | [Get your own Kat](https://kat.stuxie.dev/kat.js) | Up | 96.00% | 99.50% | 99.83% | 150 ms |
+| Featured | [Fluxer.Life](https://fluxer.life/api/health) | Up | 96.00% | 97.52% | 99.18% | 669 ms |
+| StuxieDev | [StuxieDev](https://stuxie.dev/) | Up | 96.00% | 97.52% | 99.18% | 724 ms |
+| StuxieDev | [StuxieDev Media CDN](https://global.media.stuxie.dev/icon.png) | Up | 100.00% | 100.00% | 100.00% | 180 ms |
+| StuxieDev | [StuxieDev Links](https://links.stuxie.dev/) | Up | 96.00% | 97.52% | 99.18% | 627 ms |
+| StuxieDev | [StuxieDev Social](https://social.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 895 ms |
+| StuxieDev | [archives.stuxie.dev](https://archives.stuxie.dev/) | Up | 96.00% | 97.52% | 99.18% | 528 ms |
+| StuxieDev | [archives.stuxiedev.com](https://archives.stuxiedev.com/) | Up | 96.00% | 97.52% | 99.18% | 639 ms |
+| Fluxer Projects | [Fluxer.Music](https://fluxer.music/api/health) | Up | 96.00% | 97.52% | 99.18% | 636 ms |
+| Fluxer Projects | [Setup.Fluxer.Now](https://setup.fluxer.now/api/health) | Up | 96.00% | 97.52% | 99.18% | 635 ms |
+| Fluxer Projects | [Fluxer.Dad](https://fluxer.dad/api/health) | Up | 96.00% | 97.52% | 99.07% | 511 ms |
+| Other Projects | [Projects](https://projects.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 136 ms |
+| Other Projects | [TIGHC](https://tighc.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 118 ms |
+| Other Projects | [TS4RLS](https://ts4rls.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 112 ms |
 | Other Projects | [TWRAR](https://twrar.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 119 ms |
-| Other Projects | [SNAIRK](https://snairk.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 165 ms |
-| Other Projects | [Stoots Website](https://stoots.org/api/health) | Up | 96.00% | 97.52% | 98.64% | 607 ms |
-| Other Projects | [Stoots Docs](https://docs.stoots.org/) | Up | 100.00% | 100.00% | 100.00% | 169 ms |
+| Other Projects | [SNAIRK](https://snairk.stuxie.dev/) | Up | 100.00% | 100.00% | 100.00% | 172 ms |
+| Other Projects | [Stoots Website](https://stoots.org/api/health) | Up | 96.00% | 97.52% | 98.67% | 599 ms |
+| Other Projects | [Stoots Docs](https://docs.stoots.org/) | Up | 100.00% | 100.00% | 100.00% | 174 ms |
 <!-- githup:end -->
 
 ## What's monitored
